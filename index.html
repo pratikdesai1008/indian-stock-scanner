@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <meta name="theme-color" content="#0b0f17" />
+  <link rel="manifest" href="manifest.json" />
+  <title>NSE Pre-Market Scanner</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: #131a26;
+      --border: #222d40;
+      --text: #eef2f7;
+      --muted: #94a3b8;
+      --accent: #22c55e;
+      --accent-bg: rgba(34, 197, 94, 0.14);
+      --warn: #f59e0b;
+      --warn-bg: rgba(245, 158, 11, 0.14);
+      --tag-bg: #1c273b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 16px 14px 40px;
+      line-height: 1.45;
+    }
+    header {
+      margin-bottom: 14px;
+    }
+    .top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    h1 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .badge-live {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-bg);
+      padding: 4px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .meta {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .summary-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      margin-bottom: 14px;
+      font-size: 0.88rem;
+      color: #cbd5e1;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .symbol {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+    .company {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .score {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-bg);
+      padding: 4px 10px;
+      border-radius: 8px;
+      white-space: nowrap;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: #93c5fd;
+      background: var(--tag-bg);
+      padding: 3px 8px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+    .headline {
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+    .section-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+    .detail {
+      font-size: 0.84rem;
+      color: #cbd5e1;
+      margin-bottom: 8px;
+    }
+    .risk {
+      font-size: 0.82rem;
+      color: #fcd34d;
+      background: var(--warn-bg);
+      padding: 8px 10px;
+      border-radius: 8px;
+    }
+    .error-box {
+      background: var(--card);
+      border: 1px solid #7f1d1d;
+      color: #fca5a5;
+      padding: 14px;
+      border-radius: 12px;
+      font-size: 0.86rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="top-row">
+      <h1>NSE Pre-Market Picks</h1>
+      <span class="badge-live">PRE-OPEN BRIEF</span>
+    </div>
+    <div class="meta" id="meta-time">Loading report...</div>
+  </header>
+
+  <div class="summary-box" id="market-summary">Fetching daily analysis...</div>
+  <div id="picks-container"></div>
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        // Placeholder registration hook for PWA installability
+      });
+    }
+
+    async function loadPicks() {
+      const container = document.getElementById("picks-container");
+      const summaryEl = document.getElementById("market-summary");
+      const metaEl = document.getElementById("meta-time");
+
+      try {
+        const res = await fetch("./daily_picks.json?t=" + Date.now());
+        if (!res.ok) throw new Error("Could not load daily_picks.json");
+        const data = await res.json();
+
+        metaEl.textContent = "Updated: " + (data.generated_at || "Today");
+        summaryEl.textContent = data.market_summary || "";
+
+        const picks = data.top_picks || [];
+        container.innerHTML = picks.map((p, idx) => `
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <div class="symbol">#${idx + 1} ${p.symbol}</div>
+                <div class="company">${p.company_name}</div>
+              </div>
+              <div class="score">Conviction ${p.conviction_score}/10</div>
+            </div>
+            <span class="tag">${p.catalyst_type}</span>
+            <div class="headline">${p.headline_summary}</div>
+            <div class="section-label">Materiality &amp; Setup</div>
+            <div class="detail">${p.materiality_analysis}</div>
+            <div class="risk"><strong>Watch out:</strong> ${p.risk_note}</div>
+          </article>
+        `).join("");
+      } catch (err) {
+        summaryEl.style.display = "none";
+        container.innerHTML = `
+          <div class="error-box">
+            <strong>Local preview tip:</strong> Browsers block reading local JSON via <code>file://</code>.
+            Run <code>python -m http.server 8000</code> in your project folder and open
+            <code>http://localhost:8000</code> (or host on GitHub Pages).<br/><br/>
+            Details: ${err.message}
+          </div>
+        `;
+      }
+    }
+
+    loadPicks();
+  </script>
+</body>
+</html>

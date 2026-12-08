@@ -1,0 +1,6 @@
+google-genai
+nse
+yfinance
+pydantic
+requests
+python-dotenv

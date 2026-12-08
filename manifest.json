@@ -1,0 +1,10 @@
+{
+  "name": "NSE Pre-Market Scanner",
+  "short_name": "NSE Picks",
+  "description": "Daily top 5-7 bullish Indian stock catalysts before market open",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b0f17",
+  "theme_color": "#0b0f17",
+  "orientation": "portrait"
+}
