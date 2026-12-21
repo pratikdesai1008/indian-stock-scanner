@@ -1,51 +1,60 @@
 {
-  "generated_at_ist": "2026-12-18 14:06 IST",
-  "market_summary": "Overnight corporate announcements highlight strong foundational catalysts including large strategic order wins, joint venture investments, capacity expansion, and corporate restructuring approvals, setting up a positive bias for select mid-cap and large-cap equities on the NSE.",
+  "generated_at_ist": "2026-12-21 14:53 IST",
+  "market_summary": "Corporate updates are headlined by mega order wins in the power transmission and renewable infrastructure space, alongside key regulatory clearances in pharma and manufacturing. Sterling and Wilson Renewable Energy and Skipper bagged massive contract inflows relative to their market caps, while Alembic Pharma secured USFDA approvals and Patanjali announced a share buyback.",
   "top_picks": [
     {
-      "symbol": "BBOX",
-      "company_name": "Black Box Limited",
+      "symbol": "SWSOLAR",
+      "company_name": "Sterling and Wilson Renewable Energy Limited",
       "catalyst_type": "Order Win",
-      "headline_summary": "Black Box Limited announced the receipt of a large customer order.",
-      "materiality_analysis": "Substantial order inflow for a company with a market cap of approximately Rs. 19,606 crores, supporting strong revenue visibility.",
+      "headline_summary": "Secured two domestic renewable energy contracts aggregating to over INR 2,520 crore.",
+      "materiality_analysis": "The contract value of INR 2,520 crore accounts for over 70% of the company's market cap of INR 3,594 crore, representing a massive revenue visibility boost.",
       "conviction_score": 9,
-      "risk_note": "Trading well above its 50-DMA with high liquidity; prone to short-term profit booking if broader market sentiment turns cautious."
+      "risk_note": "Stock is trading below its 50-DMA, indicating potential selling pressure or profit-taking on morning gap-up."
     },
     {
-      "symbol": "GABRIEL",
-      "company_name": "Gabriel India Limited",
-      "catalyst_type": "Expansion/Approval",
-      "headline_summary": "Gabriel India infused the second tranche of Rs. 40 Crores into its Joint Venture, Faurecia Anand Seating India.",
-      "materiality_analysis": "Meaningful capital deployment into its JV relative to its large market cap of Rs. 29,185 crores, signaling robust growth in its automotive seating business.",
+      "symbol": "SKIPPER",
+      "company_name": "Skipper Limited",
+      "catalyst_type": "Order Win",
+      "headline_summary": "Bagged fresh domestic and international T&D contracts valued at INR 1,520 crore.",
+      "materiality_analysis": "The INR 1,520 crore order represents over 25% of the company's INR 6,011 crore market capitalization, substantially strengthening forward book-to-bill.",
       "conviction_score": 8,
-      "risk_note": "Lower daily volume relative to large-cap peers; execution risks in scaling JV operations."
+      "risk_note": "The stock trades slightly below its 50-DMA and execution timeline across international projects could introduce margin variation."
     },
     {
-      "symbol": "TATASTEEL",
-      "company_name": "Tata Steel Limited",
-      "catalyst_type": "Corporate Action",
-      "headline_summary": "NCLT Cuttack Bench sanctioned the scheme of amalgamation of Neelachal Ispat Nigam Limited with Tata Steel.",
-      "materiality_analysis": "Major corporate restructuring finalization for a steel titan, streamlining operations and consolidating subsidiary assets.",
-      "conviction_score": 8,
-      "risk_note": "Stock is currently below its 50-DMA, indicating broader cyclical headwinds despite the positive structural news."
-    },
-    {
-      "symbol": "SHILPAMED",
-      "company_name": "Shilpa Medicare Limited",
+      "symbol": "APLLTD",
+      "company_name": "Alembic Pharmaceuticals Limited",
       "catalyst_type": "Expansion/Approval",
-      "headline_summary": "Shilpa Medicare received an order for shifting its registered office from Karnataka to Maharashtra.",
-      "materiality_analysis": "A strategic corporate relocation with a robust market cap of Rs. 19,325 crores and solid liquidity supporting institutional participation.",
-      "conviction_score": 7,
-      "risk_note": "Administrative relocation with indirect financial impact; relies heavily on sustained pharmaceutical sector momentum."
+      "headline_summary": "Received USFDA final approval for Vortioxetine Hydrobromide tablets across four dosage strengths.",
+      "materiality_analysis": "Expands high-margin US generic portfolio; supported by excellent price momentum trading well above its 50-DMA with steady volume.",
+      "conviction_score": 8,
+      "risk_note": "US generic pricing headwinds and launch timeline uncertainty may cap immediate margin expansion."
     },
     {
-      "symbol": "FORTIS",
-      "company_name": "Fortis Healthcare Limited",
+      "symbol": "PATANJALI",
+      "company_name": "Patanjali Foods Limited",
       "catalyst_type": "Corporate Action",
-      "headline_summary": "Fortis Healthcare received listing approval for Non-Convertible Debentures following financial restructuring.",
-      "materiality_analysis": "Balance sheet optimization and successful debt restructuring for a healthcare major with a market cap of Rs. 67,319 crores.",
+      "headline_summary": "Board approved an equity share buyback proposal.",
+      "materiality_analysis": "Provides meaningful downside valuation support and signals management confidence despite the stock being in a short-term pullback below its 50-DMA.",
       "conviction_score": 7,
-      "risk_note": "Debt-related announcements can sometimes induce volatility depending on coupon rates and repayment schedules."
+      "risk_note": "Awaiting official disclosure on the specific buyback price, size, and route (tender vs open market)."
+    },
+    {
+      "symbol": "ABB",
+      "company_name": "ABB India Limited",
+      "catalyst_type": "Order Win",
+      "headline_summary": "Bagged a INR 271 crore contract to supply advanced traction technologies for Indian Railways.",
+      "materiality_analysis": "Though 271 crore is small relative to its INR 1.6 lakh crore market cap, it reinforces leadership in Indian Railways capex amid an active structural uptrend.",
+      "conviction_score": 7,
+      "risk_note": "High absolute stock price and premium valuation multiple could moderate upside momentum."
+    },
+    {
+      "symbol": "SCHAEFFLER",
+      "company_name": "Schaeffler India Limited",
+      "catalyst_type": "Expansion/Approval",
+      "headline_summary": "Revocation of the prohibition order for Hall 2.2.1 at its Talegaon Plant 1, resuming full operations.",
+      "materiality_analysis": "Resolves key operational bottleneck and regulatory overhang on manufacturing capacity, backed by a resilient technical trend above 50-DMA.",
+      "conviction_score": 7,
+      "risk_note": "Moderate trading liquidity may result in initial opening bid-ask slippage."
     }
   ]
 }
