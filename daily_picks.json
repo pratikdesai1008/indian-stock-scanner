@@ -1,60 +1,60 @@
 {
-  "generated_at_ist": "2026-12-21 14:53 IST",
-  "market_summary": "Corporate updates are headlined by mega order wins in the power transmission and renewable infrastructure space, alongside key regulatory clearances in pharma and manufacturing. Sterling and Wilson Renewable Energy and Skipper bagged massive contract inflows relative to their market caps, while Alembic Pharma secured USFDA approvals and Patanjali announced a share buyback.",
+  "generated_at_ist": "2026-12-22 14:51 IST",
+  "market_summary": "Pre-market corporate filings show strong industrial and infrastructure activity led by Godawari Power securing operational consent for its 6 MTPA facility, key order wins for DEE Development and Arisinfra Solutions, strategic acquisition announcements by M&M, and government collaboration MoUs in defense metallurgy.",
   "top_picks": [
     {
-      "symbol": "SWSOLAR",
-      "company_name": "Sterling and Wilson Renewable Energy Limited",
-      "catalyst_type": "Order Win",
-      "headline_summary": "Secured two domestic renewable energy contracts aggregating to over INR 2,520 crore.",
-      "materiality_analysis": "The contract value of INR 2,520 crore accounts for over 70% of the company's market cap of INR 3,594 crore, representing a massive revenue visibility boost.",
+      "symbol": "GPIL",
+      "company_name": "Godawari Power And Ispat limited",
+      "catalyst_type": "Expansion/Approval",
+      "headline_summary": "Received Consent to Operate for enhanced 6.0 MTPA iron ore beneficiation and processing facility in Chhattisgarh.",
+      "materiality_analysis": "The 6.0 MTPA capacity expansion significantly enhances operational throughput and volume growth for its Rs 13,866 crore market cap, aligning with an active uptrend trading above its 50-DMA.",
       "conviction_score": 9,
-      "risk_note": "Stock is trading below its 50-DMA, indicating potential selling pressure or profit-taking on morning gap-up."
+      "risk_note": "Iron ore and steel commodity price volatility could impact realizations from expanded volumes."
     },
     {
-      "symbol": "SKIPPER",
-      "company_name": "Skipper Limited",
+      "symbol": "DEEDEV",
+      "company_name": "DEE Development Engineers Limited",
       "catalyst_type": "Order Win",
-      "headline_summary": "Bagged fresh domestic and international T&D contracts valued at INR 1,520 crore.",
-      "materiality_analysis": "The INR 1,520 crore order represents over 25% of the company's INR 6,011 crore market capitalization, substantially strengthening forward book-to-bill.",
+      "headline_summary": "Secured an order worth approximately INR 50 Crores from BHEL for seamless carbon and alloy steel pipes.",
+      "materiality_analysis": "A concrete INR 50 crore contract contributes over 1.2% directly relative to market capitalization of Rs 4,161 crore, providing revenue visibility while the stock trades above its 50-DMA.",
       "conviction_score": 8,
-      "risk_note": "The stock trades slightly below its 50-DMA and execution timeline across international projects could introduce margin variation."
+      "risk_note": "Execution timelines and input raw material pricing at its Anjar facility remain key monitorables."
     },
     {
-      "symbol": "APLLTD",
-      "company_name": "Alembic Pharmaceuticals Limited",
-      "catalyst_type": "Expansion/Approval",
-      "headline_summary": "Received USFDA final approval for Vortioxetine Hydrobromide tablets across four dosage strengths.",
-      "materiality_analysis": "Expands high-margin US generic portfolio; supported by excellent price momentum trading well above its 50-DMA with steady volume.",
+      "symbol": "ARIS",
+      "company_name": "Arisinfra Solutions Limited",
+      "catalyst_type": "Order Win",
+      "headline_summary": "Announced bagging of new contract orders supporting its infrastructure pipeline.",
+      "materiality_analysis": "New order inflows provide substantial revenue visibility for a small-cap firm (Rs 1,708 crore market cap) with high volume liquidity and bullish price momentum well above its 50-DMA.",
       "conviction_score": 8,
-      "risk_note": "US generic pricing headwinds and launch timeline uncertainty may cap immediate margin expansion."
+      "risk_note": "High historical volatility and potential intra-day profit booking after significant run-up above 50-DMA."
     },
     {
-      "symbol": "PATANJALI",
-      "company_name": "Patanjali Foods Limited",
+      "symbol": "M&M",
+      "company_name": "Mahindra & Mahindra Limited",
       "catalyst_type": "Corporate Action",
-      "headline_summary": "Board approved an equity share buyback proposal.",
-      "materiality_analysis": "Provides meaningful downside valuation support and signals management confidence despite the stock being in a short-term pullback below its 50-DMA.",
+      "headline_summary": "Executed a strategic acquisition to expand business capabilities and market reach.",
+      "materiality_analysis": "Bolt-on strategic acquisition reinforces market positioning for the large-cap auto major; strong institutional participation and clear uptrend trading comfortably above 50-DMA.",
       "conviction_score": 7,
-      "risk_note": "Awaiting official disclosure on the specific buyback price, size, and route (tender vs open market)."
+      "risk_note": "Large market cap (Rs 4.15 lakh crore) dampens high percentage single-day moves on bolt-on acquisitions."
     },
     {
-      "symbol": "ABB",
-      "company_name": "ABB India Limited",
+      "symbol": "RAILTEL",
+      "company_name": "Railtel Corporation Of India Limited",
       "catalyst_type": "Order Win",
-      "headline_summary": "Bagged a INR 271 crore contract to supply advanced traction technologies for Indian Railways.",
-      "materiality_analysis": "Though 271 crore is small relative to its INR 1.6 lakh crore market cap, it reinforces leadership in Indian Railways capex amid an active structural uptrend.",
+      "headline_summary": "Secured a new commercial work order expanding its institutional telecom and ICT backlog.",
+      "materiality_analysis": "Regular contract flow strengthens the order book for this Rs 7,502 crore public sector unit, offering a potential reversal catalyst despite trading slightly below its 50-DMA.",
       "conviction_score": 7,
-      "risk_note": "High absolute stock price and premium valuation multiple could moderate upside momentum."
+      "risk_note": "Stock is currently trading below its 50-DMA, creating technical overhead supply near Rs 242."
     },
     {
-      "symbol": "SCHAEFFLER",
-      "company_name": "Schaeffler India Limited",
+      "symbol": "MIDHANI",
+      "company_name": "Mishra Dhatu Nigam Limited",
       "catalyst_type": "Expansion/Approval",
-      "headline_summary": "Revocation of the prohibition order for Hall 2.2.1 at its Talegaon Plant 1, resuming full operations.",
-      "materiality_analysis": "Resolves key operational bottleneck and regulatory overhang on manufacturing capacity, backed by a resilient technical trend above 50-DMA.",
-      "conviction_score": 7,
-      "risk_note": "Moderate trading liquidity may result in initial opening bid-ask slippage."
+      "headline_summary": "Signed an MoU with Telangana Government and IIT Hyderabad to adopt an ITI cluster under PM-SETU.",
+      "materiality_analysis": "Partnership strengthens institutional backing and technical workforce development for special metallurgy; positive sentiment driver for a stock sustaining above its 50-DMA.",
+      "conviction_score": 6,
+      "risk_note": "MoUs do not immediately convert into direct quarterly top-line revenue additions."
     }
   ]
 }
