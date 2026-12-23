@@ -1,60 +1,60 @@
 {
-  "generated_at_ist": "2026-12-22 14:51 IST",
-  "market_summary": "Pre-market corporate filings show strong industrial and infrastructure activity led by Godawari Power securing operational consent for its 6 MTPA facility, key order wins for DEE Development and Arisinfra Solutions, strategic acquisition announcements by M&M, and government collaboration MoUs in defense metallurgy.",
+  "generated_at_ist": "2026-12-23 14:28 IST",
+  "market_summary": "Overnight corporate filings feature significant order wins, strategic capacity additions, and corporate actions across mid and small-cap segments. Companies securing substantial contract inflows and expansion milestones relative to their market caps highlight positive momentum, though technical trends remain mixed with several stocks trading near key moving averages.",
   "top_picks": [
     {
-      "symbol": "GPIL",
-      "company_name": "Godawari Power And Ispat limited",
-      "catalyst_type": "Expansion/Approval",
-      "headline_summary": "Received Consent to Operate for enhanced 6.0 MTPA iron ore beneficiation and processing facility in Chhattisgarh.",
-      "materiality_analysis": "The 6.0 MTPA capacity expansion significantly enhances operational throughput and volume growth for its Rs 13,866 crore market cap, aligning with an active uptrend trading above its 50-DMA.",
+      "symbol": "NBCC",
+      "company_name": "NBCC (India) Limited",
+      "catalyst_type": "Order Win",
+      "headline_summary": "NBCC (India) Limited received work orders amounting to Rs. 1,867.69 Cr. approx. in the ordinary course of business.",
+      "materiality_analysis": "The order size of approximately Rs. 1,867.69 crores is exceptionally large relative to its market capitalization of Rs. 19,647.9 crores, representing nearly 10 percent topline addition potential.",
       "conviction_score": 9,
-      "risk_note": "Iron ore and steel commodity price volatility could impact realizations from expanded volumes."
+      "risk_note": "The stock is currently trading below its 50-DMA, indicating potential overhead resistance despite the massive order win."
     },
     {
-      "symbol": "DEEDEV",
-      "company_name": "DEE Development Engineers Limited",
+      "symbol": "STLNETWORK",
+      "company_name": "STL Networks Limited",
       "catalyst_type": "Order Win",
-      "headline_summary": "Secured an order worth approximately INR 50 Crores from BHEL for seamless carbon and alloy steel pipes.",
-      "materiality_analysis": "A concrete INR 50 crore contract contributes over 1.2% directly relative to market capitalization of Rs 4,161 crore, providing revenue visibility while the stock trades above its 50-DMA.",
+      "headline_summary": "STL Networks Limited informed the exchange regarding the bagging and receiving of new business orders/contracts.",
+      "materiality_analysis": "Fresh contract inflows provide revenue visibility for a mid-tier market cap of Rs. 2,169.77 crores, backed by strong momentum above the 50-DMA.",
       "conviction_score": 8,
-      "risk_note": "Execution timelines and input raw material pricing at its Anjar facility remain key monitorables."
+      "risk_note": "High intraday volatility and liquidity can amplify downward swings if broader market sentiment turns negative."
     },
     {
-      "symbol": "ARIS",
-      "company_name": "Arisinfra Solutions Limited",
-      "catalyst_type": "Order Win",
-      "headline_summary": "Announced bagging of new contract orders supporting its infrastructure pipeline.",
-      "materiality_analysis": "New order inflows provide substantial revenue visibility for a small-cap firm (Rs 1,708 crore market cap) with high volume liquidity and bullish price momentum well above its 50-DMA.",
-      "conviction_score": 8,
-      "risk_note": "High historical volatility and potential intra-day profit booking after significant run-up above 50-DMA."
-    },
-    {
-      "symbol": "M&M",
-      "company_name": "Mahindra & Mahindra Limited",
-      "catalyst_type": "Corporate Action",
-      "headline_summary": "Executed a strategic acquisition to expand business capabilities and market reach.",
-      "materiality_analysis": "Bolt-on strategic acquisition reinforces market positioning for the large-cap auto major; strong institutional participation and clear uptrend trading comfortably above 50-DMA.",
-      "conviction_score": 7,
-      "risk_note": "Large market cap (Rs 4.15 lakh crore) dampens high percentage single-day moves on bolt-on acquisitions."
-    },
-    {
-      "symbol": "RAILTEL",
-      "company_name": "Railtel Corporation Of India Limited",
-      "catalyst_type": "Order Win",
-      "headline_summary": "Secured a new commercial work order expanding its institutional telecom and ICT backlog.",
-      "materiality_analysis": "Regular contract flow strengthens the order book for this Rs 7,502 crore public sector unit, offering a potential reversal catalyst despite trading slightly below its 50-DMA.",
-      "conviction_score": 7,
-      "risk_note": "Stock is currently trading below its 50-DMA, creating technical overhead supply near Rs 242."
-    },
-    {
-      "symbol": "MIDHANI",
-      "company_name": "Mishra Dhatu Nigam Limited",
+      "symbol": "SAMBHV",
+      "company_name": "Sambhv Steel Tubes Limited",
       "catalyst_type": "Expansion/Approval",
-      "headline_summary": "Signed an MoU with Telangana Government and IIT Hyderabad to adopt an ITI cluster under PM-SETU.",
-      "materiality_analysis": "Partnership strengthens institutional backing and technical workforce development for special metallurgy; positive sentiment driver for a stock sustaining above its 50-DMA.",
+      "headline_summary": "Sambhv Steel Tubes Limited announced a strategic capacity addition to scale up its manufacturing output.",
+      "materiality_analysis": "Capacity expansion for a company with a market cap of Rs. 5,506.52 crores signals strong operational demand and future revenue scaling, supported by an established uptrend above the 50-DMA.",
+      "conviction_score": 8,
+      "risk_note": "Execution delays or capital expenditure overruns could temporarily weigh on short-term sentiment."
+    },
+    {
+      "symbol": "AEROFLEX",
+      "company_name": "Aeroflex Industries Limited",
+      "catalyst_type": "Expansion/Approval",
+      "headline_summary": "Aeroflex Industries Limited informed the exchange about a fresh capacity addition.",
+      "materiality_analysis": "Expansion aligns well with its market cap of Rs. 6,590.07 crores, sitting right at its 50-DMA with robust daily liquidity.",
+      "conviction_score": 7,
+      "risk_note": "Consolidation near the 50-DMA level could lead to range-bound movement before a decisive breakout."
+    },
+    {
+      "symbol": "ADVENZYMES",
+      "company_name": "Advanced Enzyme Technologies Limited",
+      "catalyst_type": "Corporate Action",
+      "headline_summary": "Advanced Enzyme Technologies Limited announced a strategic acquisition to boost its product portfolio.",
+      "materiality_analysis": "Inorganic growth initiatives for a Rs. 3,244.6 crore market cap company are positive, especially with the stock trading firmly above its 50-DMA uptrend.",
+      "conviction_score": 7,
+      "risk_note": "Integration risks associated with newly acquired entities require close monitoring."
+    },
+    {
+      "symbol": "IOC",
+      "company_name": "Indian Oil Corporation Limited",
+      "catalyst_type": "Corporate Action",
+      "headline_summary": "Indian Oil Corporation Limited set December 30, 2026, as the record date for its upcoming dividend.",
+      "materiality_analysis": "As a mega-cap company with a valuation of over Rs. 2 lakh crores, the corporate action offers steady income appeal, supported by a healthy technical trend above the 50-DMA.",
       "conviction_score": 6,
-      "risk_note": "MoUs do not immediately convert into direct quarterly top-line revenue additions."
+      "risk_note": "Being a high-cap PSU stock, immediate price appreciation might be muted compared to agile small-caps."
     }
   ]
 }
