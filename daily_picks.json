@@ -1,60 +1,60 @@
 {
-  "generated_at_ist": "2026-12-23 14:28 IST",
-  "market_summary": "Overnight corporate filings feature significant order wins, strategic capacity additions, and corporate actions across mid and small-cap segments. Companies securing substantial contract inflows and expansion milestones relative to their market caps highlight positive momentum, though technical trends remain mixed with several stocks trading near key moving averages.",
+  "generated_at_ist": "2026-12-24 14:38 IST",
+  "market_summary": "Pre-market outlook features robust catalysts led by mega-cap pharmaceutical approvals, massive capacity expansion announcements in the metals sector, new corporate order wins, and strategic share buybacks.",
   "top_picks": [
     {
-      "symbol": "NBCC",
-      "company_name": "NBCC (India) Limited",
-      "catalyst_type": "Order Win",
-      "headline_summary": "NBCC (India) Limited received work orders amounting to Rs. 1,867.69 Cr. approx. in the ordinary course of business.",
-      "materiality_analysis": "The order size of approximately Rs. 1,867.69 crores is exceptionally large relative to its market capitalization of Rs. 19,647.9 crores, representing nearly 10 percent topline addition potential.",
+      "symbol": "LUPIN",
+      "company_name": "Lupin Limited",
+      "catalyst_type": "Expansion/Approval",
+      "headline_summary": "Lupin receives approval for its Denosumab biosimilar in Japan.",
+      "materiality_analysis": "Highly significant international regulatory approval for a large-cap pharma player with a market cap of over 97,000 crores, supporting its ongoing technical uptrend above the 50-DMA.",
       "conviction_score": 9,
-      "risk_note": "The stock is currently trading below its 50-DMA, indicating potential overhead resistance despite the massive order win."
+      "risk_note": "High valuation multiples and currency fluctuation risks affecting overseas revenue realization."
     },
     {
-      "symbol": "STLNETWORK",
-      "company_name": "STL Networks Limited",
+      "symbol": "STEELXIND",
+      "company_name": "STEEL EXCHANGE INDIA LIMITED",
+      "catalyst_type": "Expansion/Approval",
+      "headline_summary": "Andhra Pradesh CM lays foundation stone for Rs 5,194 crore expansion, tripling capacity to 1.5 MTPA.",
+      "materiality_analysis": "Massive capital expenditure plan relative to its 1,218 crore market cap, providing long-term structural growth despite currently trading below its 50-DMA.",
+      "conviction_score": 8,
+      "risk_note": "Execution delays and cyclical commodity price volatility could weigh on near-term sentiment."
+    },
+    {
+      "symbol": "SUDARSCHEM",
+      "company_name": "Sudarshan Chemical Industries Limited",
+      "catalyst_type": "Corporate Action",
+      "headline_summary": "Sudarshan Chemical Industries Limited has informed the Exchange about a share buyback.",
+      "materiality_analysis": "Demonstrates management confidence and capital allocation efficiency for a mid-cap company positioned in an established uptrend above its 50-DMA.",
+      "conviction_score": 8,
+      "risk_note": "Buyback acceptance ratios and potential limited liquidity during open market execution."
+    },
+    {
+      "symbol": "ADROITINFO",
+      "company_name": "Adroit Infotech Limited",
       "catalyst_type": "Order Win",
-      "headline_summary": "STL Networks Limited informed the exchange regarding the bagging and receiving of new business orders/contracts.",
-      "materiality_analysis": "Fresh contract inflows provide revenue visibility for a mid-tier market cap of Rs. 2,169.77 crores, backed by strong momentum above the 50-DMA.",
-      "conviction_score": 8,
-      "risk_note": "High intraday volatility and liquidity can amplify downward swings if broader market sentiment turns negative."
-    },
-    {
-      "symbol": "SAMBHV",
-      "company_name": "Sambhv Steel Tubes Limited",
-      "catalyst_type": "Expansion/Approval",
-      "headline_summary": "Sambhv Steel Tubes Limited announced a strategic capacity addition to scale up its manufacturing output.",
-      "materiality_analysis": "Capacity expansion for a company with a market cap of Rs. 5,506.52 crores signals strong operational demand and future revenue scaling, supported by an established uptrend above the 50-DMA.",
-      "conviction_score": 8,
-      "risk_note": "Execution delays or capital expenditure overruns could temporarily weigh on short-term sentiment."
-    },
-    {
-      "symbol": "AEROFLEX",
-      "company_name": "Aeroflex Industries Limited",
-      "catalyst_type": "Expansion/Approval",
-      "headline_summary": "Aeroflex Industries Limited informed the exchange about a fresh capacity addition.",
-      "materiality_analysis": "Expansion aligns well with its market cap of Rs. 6,590.07 crores, sitting right at its 50-DMA with robust daily liquidity.",
+      "headline_summary": "Subsidiary awarded two strategic domestic service purchase orders from a leading global IT enterprise.",
+      "materiality_analysis": "Meaningful contract wins for a small-cap entity with a 103 crore market cap, backed by strong momentum trading above its 50-DMA.",
       "conviction_score": 7,
-      "risk_note": "Consolidation near the 50-DMA level could lead to range-bound movement before a decisive breakout."
+      "risk_note": "Low absolute liquidity and concentration risk with the primary client."
     },
     {
-      "symbol": "ADVENZYMES",
-      "company_name": "Advanced Enzyme Technologies Limited",
+      "symbol": "TATASTEEL",
+      "company_name": "Tata Steel Limited",
       "catalyst_type": "Corporate Action",
-      "headline_summary": "Advanced Enzyme Technologies Limited announced a strategic acquisition to boost its product portfolio.",
-      "materiality_analysis": "Inorganic growth initiatives for a Rs. 3,244.6 crore market cap company are positive, especially with the stock trading firmly above its 50-DMA uptrend.",
+      "headline_summary": "NCLT Cuttack Bench approves and sanctions the scheme of amalgamation with Neelachal Ispat Nigam Limited.",
+      "materiality_analysis": "Important structural consolidation for a mega-cap steel major, enhancing operational synergies and resource integration.",
       "conviction_score": 7,
-      "risk_note": "Integration risks associated with newly acquired entities require close monitoring."
+      "risk_note": "Currently trading below 50-DMA amid broader headwinds in the global steel demand cycle."
     },
     {
-      "symbol": "IOC",
-      "company_name": "Indian Oil Corporation Limited",
-      "catalyst_type": "Corporate Action",
-      "headline_summary": "Indian Oil Corporation Limited set December 30, 2026, as the record date for its upcoming dividend.",
-      "materiality_analysis": "As a mega-cap company with a valuation of over Rs. 2 lakh crores, the corporate action offers steady income appeal, supported by a healthy technical trend above the 50-DMA.",
+      "symbol": "PANACEABIO",
+      "company_name": "Panacea Biotec Limited",
+      "catalyst_type": "Order Win",
+      "headline_summary": "Panacea Biotec Limited has informed the exchange about bagging new orders/contracts.",
+      "materiality_analysis": "Adds to top-line visibility for a mid-tier biotech firm trading in a firm uptrend above its 50-DMA.",
       "conviction_score": 6,
-      "risk_note": "Being a high-cap PSU stock, immediate price appreciation might be muted compared to agile small-caps."
+      "risk_note": "Order size details are sparse, which may trigger speculative volatility at the market open."
     }
   ]
 }
