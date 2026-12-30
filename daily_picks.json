@@ -1,1 +1,60 @@
-{"generated_at_ist":"2026-12-29 15:21 IST","market_summary":"Trading desks are focusing on major defence export contract wins, strategic regulatory milestone clearances, and share buyback announcements across mid-to-large-cap names heading into the session.","top_picks":[{"symbol":"SOLARINDS","company_name":"Solar Industries India Limited","catalyst_type":"Order Win","headline_summary":"Solar Industries secured a massive export order for supply of defence products valued at INR 3,400 Crores.","materiality_analysis":"A single contract of INR 3,400 Crores adds multi-quarter revenue visibility for the defence division; the stock maintains solid institutional momentum comfortably trading above its 50-DMA.","conviction_score":9,"risk_note":"Possible profit taking or gap-fade at the open given large contract headline expectations."},{"symbol":"SUDARSCHEM","company_name":"Sudarshan Chemical Industries Limited","catalyst_type":"Corporate Action","headline_summary":"Sudarshan Chemical has released the public announcement for the buyback of equity shares.","materiality_analysis":"The share buyback provides downside price support and signals capital allocation confidence; the stock trades in an established uptrend above its 50-DMA of INR 1,107.42.","conviction_score":8,"risk_note":"Final premium and size parameters need verification to assess exact EPS accretion."},{"symbol":"SAKAR","company_name":"Sakar Healthcare Limited","catalyst_type":"Expansion/Approval","headline_summary":"Sakar Healthcare achieved key regulatory approvals including 4 new MAs, 11 site variations, and 1 new API CEP.","materiality_analysis":"The expanded basket of dossier clearances materially expands European and export addressable market sizes for a INR 2,221 Cr market-cap firm, supporting its prevailing uptrend above 50-DMA.","conviction_score":8,"risk_note":"Lower 20-day liquidity of around 69k shares could result in higher bid-ask spreads."},{"symbol":"DBOL","company_name":"Dhampur Bio Organics Limited","catalyst_type":"Corporate Action","headline_summary":"Dhampur Bio Organics submitted statutory undertakings to the NSE to advance its share buyback program.","materiality_analysis":"Advancement of the buyback mechanism provides capital return support for the sub-INR 1,000 Cr market cap company, which remains resilient above its 50-DMA.","conviction_score":7,"risk_note":"Sugar and bio-fuel sector earnings remain susceptible to cyclical ethanol blending policies."},{"symbol":"SPMLINFRA","company_name":"SPML Infra Limited","catalyst_type":"Order Win","headline_summary":"SPML Infra announced receipt of fresh domestic infrastructure project orders.","materiality_analysis":"Contract inflows sustain order backlog growth for this small-cap contractor, supported by high trading volume despite being slightly below its 50-DMA.","conviction_score":6,"risk_note":"Working capital intensity and project execution timelines remain key overhangs."},{"symbol":"ASIANENE","company_name":"Asian Energy Services Limited","catalyst_type":"Expansion/Approval","headline_summary":"Asian Energy commenced post-merger operational integration of Oilmax assets into a unified energy and minerals platform.","materiality_analysis":"Merger synergy realization can expand EBITDA margins and expand service lines, though the stock has been consolidating below its 50-DMA.","conviction_score":6,"risk_note":"Post-merger integration risks and structural downtrend over the medium term."}]}
+{
+  "generated_at_ist": "2026-12-30 15:11 IST",
+  "market_summary": "Corporate updates are led by material export and domestic order inflows in industrial manufacturing, strategic capacity commissioning in green energy, and synergistic acquisitions across consumer-tech and electronic manufacturing services.",
+  "top_picks": [
+    {
+      "symbol": "SURYAROSNI",
+      "company_name": "Surya Roshni Limited",
+      "catalyst_type": "Order Win",
+      "headline_summary": "Secured major export and domestic orders totaling approximately INR 151.81 Crores.",
+      "materiality_analysis": "The combined orders represent roughly 3.6% of the company's INR 4,163.59 Crore market capitalization, providing visible revenue acceleration despite the stock currently trading below its 50-DMA.",
+      "conviction_score": 8,
+      "risk_note": "Technical resistance near the 50-DMA level of INR 205.43 may trigger early profit booking."
+    },
+    {
+      "symbol": "JNPR",
+      "company_name": "Juniper Green Energy Limited",
+      "catalyst_type": "Expansion/Approval",
+      "headline_summary": "Successfully commissioned additional renewable operational capacity.",
+      "materiality_analysis": "Directly enhances revenue-generating operational asset base; stock exhibits constructive momentum maintaining status above its 50-DMA of INR 247.15 on a market cap of INR 14,603.70 Crores.",
+      "conviction_score": 8,
+      "risk_note": "Relatively moderate trading volume of 318k shares could lead to wider bid-ask spreads at market open."
+    },
+    {
+      "symbol": "SYRMA",
+      "company_name": "Syrma SGS Technology Limited",
+      "catalyst_type": "Corporate Action",
+      "headline_summary": "Completed the second tranche acquisition of Elcome Integrated Systems Private Limited.",
+      "materiality_analysis": "Strengthens EMS market footprint and inorganic growth trajectory; technically well-positioned in a clear uptrend above its 50-DMA (INR 1,567.89) with robust 1.2M daily liquidity.",
+      "conviction_score": 7,
+      "risk_note": "Integration costs and operational consolidation could weigh on near-term operating margins."
+    },
+    {
+      "symbol": "HONASA",
+      "company_name": "Honasa Consumer Limited",
+      "catalyst_type": "Corporate Action",
+      "headline_summary": "Approved acquisition of an additional 26% equity stake in Couch Commerce Private Limited.",
+      "materiality_analysis": "Deepens consolidation in high-growth digital commerce verticals; strong price action trading comfortably above its 50-DMA (INR 511.32) supported by heavy liquidity.",
+      "conviction_score": 7,
+      "risk_note": "Broader FMCG sector valuation multiples remain elevated, sensitive to consumption trend slowdowns."
+    },
+    {
+      "symbol": "WAAREEENER",
+      "company_name": "Waaree Energies Limited",
+      "catalyst_type": "Expansion/Approval",
+      "headline_summary": "Entered into a key Joint Venture Agreement to expand manufacturing and technology synergies.",
+      "materiality_analysis": "Strategic partnership broadens long-term market access and capacity utilization for the INR 53,183 Crore solar leader, backed by high institutional liquidity of 1.48M shares.",
+      "conviction_score": 6,
+      "risk_note": "Stock remains in a structural correction below its 50-DMA (INR 2,323.43), requiring cautious position sizing."
+    },
+    {
+      "symbol": "CEIGALL",
+      "company_name": "Ceigall India Limited",
+      "catalyst_type": "Order Win",
+      "headline_summary": "Wholly owned subsidiary Ceigall Infra Projects bagged fresh commercial infrastructure contracts.",
+      "materiality_analysis": "Bolsters the consolidated EPC order book against an INR 6,422.93 Crore market capitalization, aiding medium-term earnings visibility.",
+      "conviction_score": 6,
+      "risk_note": "Below-average trading volume (148k shares) and overhead resistance at the 50-DMA of INR 382.83."
+    }
+  ]
+}
